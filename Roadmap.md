@@ -1,8 +1,8 @@
 ## Milestone 0.1.0
-- [ ] Documentation, Milestones, Tasks
+- [x] Documentation, Milestones, Tasks
 
 ## Milestone 0.2.0
-- [ ] Add base parcer, router, control with tests
-- [ ] Setup Makefile
-- [ ] Setup Travis CI
-- [ ] Setup code coverage information (codecov.io)
+- [x] Add base parcer, router, control with tests
+- [x] Setup Makefile
+- [x] Setup Travis CI
+- [x] Setup code coverage information (codecov.io)
