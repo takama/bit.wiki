@@ -9,4 +9,4 @@
 
 ## Milestone 0.3.0
 - [x] Add parameters management
-- [x] Added middleware for registration of the routes
+- [x] Add middleware for registration of the routes
