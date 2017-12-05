@@ -6,3 +6,7 @@
 - [x] Setup Makefile
 - [x] Setup Travis CI
 - [x] Setup code coverage information (codecov.io)
+
+## Milestone 0.3.0
+- [x] Add parameters management
+- [x] Added middleware for registration of the routes
